@@ -1,0 +1,9 @@
+TC_ID,Module,API Name,Endpoint,Method,Priority,Test Scenario,Test Type,Request Data,Expected Status Code,Expected Result
+DR_API_01,Driver,Register Driver,/driver/register,POST,P0,Register driver with valid data,Positive,Valid driver payload,200,Driver registered successfully
+DR_API_02,Driver,Register Driver,/driver/register,POST,P0,Register driver with missing email,Negative,Email missing,400,Validation error displayed
+DR_API_03,Driver,Register Driver,/driver/register,POST,P0,Register driver with invalid phone,Negative,Phone = abc123,400,Invalid phone error
+DR_API_04,Driver,Register Driver,/driver/register,POST,P1,Register driver with duplicate email,Negative,Existing email,409,Duplicate record error
+DR_API_05,Driver,Register Driver,/driver/register,POST,P1,Register driver without license number,Negative,License missing,400,License required error
+DR_API_06,Driver,Register Driver,/driver/register,POST,P0,Register driver without auth token,Security,No token,401 / 403,Unauthorized access
+DR_API_07,Driver,Register Driver,/driver/register,POST,P0,Empty request body,Negative,{},400,Mandatory fields missing
+DR_API_08,Driver,Register Driver,/driver/register,POST,P0,Server error handling,Error,Invalid backend data,500,Proper error response

@@ -1,0 +1,31 @@
+16:06:32.212 [main] INFO  ui_tests.TC001_AdminSignup - chrome launched in NORMAL mode.
+16:06:32.604 [main] INFO  ui_tests.TC001_AdminSignup - Browser Window is maximized.
+16:06:32.608 [main] INFO  utilities.ExtentNew - Starting Test 1 : ui_tests.TC001_AdminSignup :: verifySignupRegistration
+16:06:32.618 [main] DEBUG ui_tests.TC001_AdminSignup - logging started
+16:06:32.618 [main] INFO  ui_tests.TC001_AdminSignup - starting TC001_RegisterUser
+16:06:32.618 [main] INFO  ui_tests.TC001_AdminSignup - STEP 1: Launching the browser
+16:06:32.618 [main] INFO  ui_tests.TC001_AdminSignup - STEP 2: Navigating to baseURL: http://dev.etruckingsystem.com/auth
+16:06:41.534 [main] INFO  ui_tests.TC001_AdminSignup - STEP 3: Clicking on 'AdminYesTextLink'
+16:06:41.535 [main] INFO  ui_tests.TC001_AdminSignup - STEP 4: Verify login page is visible
+16:06:41.537 [main] INFO  ui_tests.TC001_AdminSignup - STEP 5: Clicked on signuplink
+16:06:42.232 [main] INFO  ui_tests.TC001_AdminSignup - STEP 6: Verify register page is visible
+16:06:42.234 [main] INFO  ui_tests.TC001_AdminSignup - STEP 7: Enter FirstName
+16:06:42.616 [main] INFO  ui_tests.TC001_AdminSignup - STEP 8: Enter LastName
+16:06:42.664 [main] INFO  ui_tests.TC001_AdminSignup - STEP 9: Enter email
+16:06:42.730 [main] INFO  ui_tests.TC001_AdminSignup - STEP 10: Enter phone
+16:06:42.778 [main] INFO  ui_tests.TC001_AdminSignup - STEP 11: Enter DotNumber
+16:06:42.810 [main] INFO  ui_tests.TC001_AdminSignup - STEP 12: Click 'submitButton' button
+16:06:42.856 [main] INFO  ui_tests.TC001_AdminSignup - STEP 13: Verify password page is visible
+16:06:43.885 [main] INFO  ui_tests.TC001_AdminSignup - STEP 14: Enter Password
+16:06:43.947 [main] INFO  ui_tests.TC001_AdminSignup - STEP 15: Enter ConfirmPassword
+16:06:43.984 [main] INFO  ui_tests.TC001_AdminSignup - STEP 16: click SignupButton
+16:06:44.015 [main] INFO  ui_tests.TC001_AdminSignup - STEP 17: Verify 'verifyPhone' page is visible
+16:06:45.579 [main] INFO  ui_tests.TC001_AdminSignup - getOTPcontainsMessage: 
+16:06:45.590 [main] INFO  ui_tests.TC001_AdminSignup - getLinkSentMessage: 
+16:06:45.600 [main] INFO  ui_tests.TC001_AdminSignup - getOTPsentMessage: 
+16:06:45.608 [main] INFO  ui_tests.TC001_AdminSignup - ExtractOTPcontainsMessage: 
+16:06:45.608 [main] DEBUG ui_tests.TC001_AdminSignup - application logs end.......
+16:06:45.608 [main] INFO  ui_tests.TC001_AdminSignup - **** finished TC001a_verifySignupRegistration  *****
+16:06:45.706 [main] INFO  ui_tests.TC001_AdminSignup - Browser is closed.
+
+16:06:50.833 [main] INFO  utilities.ExtentNew - Execution finished. Report: UI-Test-Report-2026.01.09.16.06.30.html
